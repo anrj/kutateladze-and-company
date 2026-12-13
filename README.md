@@ -4,6 +4,6 @@
 **Team:** Anri Javakhishvili (@anrj) · Giorgi Gogichashvili (@gogicho) · Davit Kutateladze (@QutaInParis) · Nikoloz Tukhashvili (@Tuxa4Life)
 
 [Live Product](https://nuskha.tuxa.ge/) \
-[PostHog Dashboard](https://eu.posthog.com/project/365085/dashboard/1154313)
+[PostHog Dashboard](https://eu.posthog.com/shared/gkbTt476Z0uWeRv810RV4KPukeSugA)
 
 See DECISIONS.md for every product decision and the evidence behind it.
